@@ -22,8 +22,7 @@ for name, v, c in [("EGA report (gas, UAE)", r["anchors"]["EGA_gas_UAE_report"],
     ax.axhline(v, ls="--", lw=1, color=c); ax.annotate(name, (5.45, v), fontsize=8, color=c)
 ax.set_xticks(range(len(scen))); ax.set_xticklabels(labels, rotation=20, ha="right")
 ax.set_ylabel("t CO2e / t ingot (cradle-to-gate, P5–P50–P95)")
-ax.set_title("Primary aluminium PCF by grid scenario — 10k-draw Monte Carlo\n"
-             "(100% secondary data; illustrative archetypes — NOT an EPD)")
+ax.set_title("Primary aluminium PCF by grid scenario — 10k-draw Monte Carlo")
 fig.tight_layout(); fig.savefig("fig1_scenarios.png", dpi=150)
 
 # Fig 2: allocation experiment at 30% pre-consumer scrap
@@ -39,8 +38,7 @@ for j, m in enumerate(methods):
     ax.bar([i + (j-1)*w for i in range(len(scen))], ys, width=w, label=mlab[j])
 ax.set_xticks(range(len(scen))); ax.set_xticklabels(labels, rotation=20, ha="right")
 ax.set_ylabel("t CO2e / t ingot at 30% pre-consumer scrap")
-ax.set_title("Same metal, same rulebook, two permitted ways of counting recycled scrap\n"
-             "Within any single producer, the choice moves the reported figure by up to 41%")
+ax.set_title("Within any single producer, the choice moves the reported figure by up to 41%")
 ax.legend(fontsize=8)
 fig.tight_layout(); fig.savefig("fig2_allocation.png", dpi=150)
 print("charts written")
