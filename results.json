@@ -1,0 +1,536 @@
+{
+ "deterministic": {
+  "S1_Quebec_hydro": {
+   "grid_gpkwh": 34.5,
+   "gwp_t": 5.12,
+   "electricity_share": 0.094,
+   "cbam_direct_t": 1.476
+  },
+  "S2_Norway_hydro": {
+   "grid_gpkwh": 22.7,
+   "gwp_t": 4.96,
+   "electricity_share": 0.064,
+   "cbam_direct_t": 1.476
+  },
+  "S3_Iceland_hydro_geo": {
+   "grid_gpkwh": 28.1,
+   "gwp_t": 5.03,
+   "electricity_share": 0.078,
+   "cbam_direct_t": 1.476
+  },
+  "S4_EU_mix": {
+   "grid_gpkwh": 213.0,
+   "gwp_t": 7.62,
+   "electricity_share": 0.391,
+   "cbam_direct_t": 1.476
+  },
+  "S5_Gulf_gas_captive": {
+   "grid_gpkwh": 458.0,
+   "gwp_t": 11.05,
+   "electricity_share": 0.58,
+   "cbam_direct_t": 1.476
+  },
+  "S6_Shandong_coal_captive": {
+   "grid_gpkwh": 920.0,
+   "gwp_t": 17.52,
+   "electricity_share": 0.735,
+   "cbam_direct_t": 1.476
+  }
+ },
+ "anchors": {
+  "EGA_gas_UAE_report": 10.545,
+  "Alba_EPD_Bahrain": 11.6,
+  "Inalum_EPD_press_sum": 11.58,
+  "model_S5_Gulf_gas": 11.05
+ },
+ "monte_carlo": {
+  "S1_Quebec_hydro": {
+   "P5": 4.41,
+   "P50": 5.17,
+   "P95": 6.09
+  },
+  "S2_Norway_hydro": {
+   "P5": 4.25,
+   "P50": 5.01,
+   "P95": 5.94
+  },
+  "S3_Iceland_hydro_geo": {
+   "P5": 4.34,
+   "P50": 5.09,
+   "P95": 6.0
+  },
+  "S4_EU_mix": {
+   "P5": 6.84,
+   "P50": 7.67,
+   "P95": 8.68
+  },
+  "S5_Gulf_gas_captive": {
+   "P5": 9.96,
+   "P50": 11.12,
+   "P95": 12.4
+  },
+  "S6_Shandong_coal_captive": {
+   "P5": 15.11,
+   "P50": 17.56,
+   "P95": 20.58
+  }
+ },
+ "spearman_variance_shares": {
+  "S1_Quebec_hydro": {
+   "R01": 0.001,
+   "R02": 0.002,
+   "R08": 0.637,
+   "R09": 0.0,
+   "R10": 0.302,
+   "R11": 0.057
+  },
+  "S2_Norway_hydro": {
+   "R01": 0.002,
+   "R03": 0.026,
+   "R08": 0.622,
+   "R09": 0.001,
+   "R10": 0.297,
+   "R11": 0.053
+  },
+  "S3_Iceland_hydro_geo": {
+   "R01": 0.002,
+   "R04": 0.03,
+   "R08": 0.623,
+   "R09": 0.001,
+   "R10": 0.291,
+   "R11": 0.053
+  },
+  "S4_EU_mix": {
+   "R01": 0.06,
+   "R05": 0.147,
+   "R08": 0.513,
+   "R09": 0.0,
+   "R10": 0.238,
+   "R11": 0.042
+  },
+  "S5_Gulf_gas_captive": {
+   "R01": 0.146,
+   "R06": 0.417,
+   "R08": 0.281,
+   "R09": 0.001,
+   "R10": 0.132,
+   "R11": 0.024
+  },
+  "S6_Shandong_coal_captive": {
+   "R01": 0.111,
+   "R07": 0.796,
+   "R08": 0.063,
+   "R09": 0.001,
+   "R10": 0.021,
+   "R11": 0.008
+  }
+ },
+ "allocation_experiment": [
+  {
+   "scenario": "S1_Quebec_hydro",
+   "scrap_share": 0.01,
+   "method": "waste",
+   "gwp_t": 5.08
+  },
+  {
+   "scenario": "S1_Quebec_hydro",
+   "scrap_share": 0.01,
+   "method": "coproduct_50",
+   "gwp_t": 5.1
+  },
+  {
+   "scenario": "S1_Quebec_hydro",
+   "scrap_share": 0.01,
+   "method": "coproduct_100",
+   "gwp_t": 5.13
+  },
+  {
+   "scenario": "S1_Quebec_hydro",
+   "scrap_share": 0.15,
+   "method": "waste",
+   "gwp_t": 4.42
+  },
+  {
+   "scenario": "S1_Quebec_hydro",
+   "scrap_share": 0.15,
+   "method": "coproduct_50",
+   "gwp_t": 4.81
+  },
+  {
+   "scenario": "S1_Quebec_hydro",
+   "scrap_share": 0.15,
+   "method": "coproduct_100",
+   "gwp_t": 5.19
+  },
+  {
+   "scenario": "S1_Quebec_hydro",
+   "scrap_share": 0.3,
+   "method": "waste",
+   "gwp_t": 3.72
+  },
+  {
+   "scenario": "S1_Quebec_hydro",
+   "scrap_share": 0.3,
+   "method": "coproduct_50",
+   "gwp_t": 4.49
+  },
+  {
+   "scenario": "S1_Quebec_hydro",
+   "scrap_share": 0.3,
+   "method": "coproduct_100",
+   "gwp_t": 5.26
+  },
+  {
+   "scenario": "S2_Norway_hydro",
+   "scrap_share": 0.01,
+   "method": "waste",
+   "gwp_t": 4.91
+  },
+  {
+   "scenario": "S2_Norway_hydro",
+   "scrap_share": 0.01,
+   "method": "coproduct_50",
+   "gwp_t": 4.94
+  },
+  {
+   "scenario": "S2_Norway_hydro",
+   "scrap_share": 0.01,
+   "method": "coproduct_100",
+   "gwp_t": 4.96
+  },
+  {
+   "scenario": "S2_Norway_hydro",
+   "scrap_share": 0.15,
+   "method": "waste",
+   "gwp_t": 4.28
+  },
+  {
+   "scenario": "S2_Norway_hydro",
+   "scrap_share": 0.15,
+   "method": "coproduct_50",
+   "gwp_t": 4.65
+  },
+  {
+   "scenario": "S2_Norway_hydro",
+   "scrap_share": 0.15,
+   "method": "coproduct_100",
+   "gwp_t": 5.03
+  },
+  {
+   "scenario": "S2_Norway_hydro",
+   "scrap_share": 0.3,
+   "method": "waste",
+   "gwp_t": 3.61
+  },
+  {
+   "scenario": "S2_Norway_hydro",
+   "scrap_share": 0.3,
+   "method": "coproduct_50",
+   "gwp_t": 4.35
+  },
+  {
+   "scenario": "S2_Norway_hydro",
+   "scrap_share": 0.3,
+   "method": "coproduct_100",
+   "gwp_t": 5.09
+  },
+  {
+   "scenario": "S3_Iceland_hydro_geo",
+   "scrap_share": 0.01,
+   "method": "waste",
+   "gwp_t": 4.99
+  },
+  {
+   "scenario": "S3_Iceland_hydro_geo",
+   "scrap_share": 0.01,
+   "method": "coproduct_50",
+   "gwp_t": 5.01
+  },
+  {
+   "scenario": "S3_Iceland_hydro_geo",
+   "scrap_share": 0.01,
+   "method": "coproduct_100",
+   "gwp_t": 5.04
+  },
+  {
+   "scenario": "S3_Iceland_hydro_geo",
+   "scrap_share": 0.15,
+   "method": "waste",
+   "gwp_t": 4.35
+  },
+  {
+   "scenario": "S3_Iceland_hydro_geo",
+   "scrap_share": 0.15,
+   "method": "coproduct_50",
+   "gwp_t": 4.72
+  },
+  {
+   "scenario": "S3_Iceland_hydro_geo",
+   "scrap_share": 0.15,
+   "method": "coproduct_100",
+   "gwp_t": 5.1
+  },
+  {
+   "scenario": "S3_Iceland_hydro_geo",
+   "scrap_share": 0.3,
+   "method": "waste",
+   "gwp_t": 3.66
+  },
+  {
+   "scenario": "S3_Iceland_hydro_geo",
+   "scrap_share": 0.3,
+   "method": "coproduct_50",
+   "gwp_t": 4.41
+  },
+  {
+   "scenario": "S3_Iceland_hydro_geo",
+   "scrap_share": 0.3,
+   "method": "coproduct_100",
+   "gwp_t": 5.17
+  },
+  {
+   "scenario": "S4_EU_mix",
+   "scrap_share": 0.01,
+   "method": "waste",
+   "gwp_t": 7.55
+  },
+  {
+   "scenario": "S4_EU_mix",
+   "scrap_share": 0.01,
+   "method": "coproduct_50",
+   "gwp_t": 7.59
+  },
+  {
+   "scenario": "S4_EU_mix",
+   "scrap_share": 0.01,
+   "method": "coproduct_100",
+   "gwp_t": 7.63
+  },
+  {
+   "scenario": "S4_EU_mix",
+   "scrap_share": 0.15,
+   "method": "waste",
+   "gwp_t": 6.55
+  },
+  {
+   "scenario": "S4_EU_mix",
+   "scrap_share": 0.15,
+   "method": "coproduct_50",
+   "gwp_t": 7.12
+  },
+  {
+   "scenario": "S4_EU_mix",
+   "scrap_share": 0.15,
+   "method": "coproduct_100",
+   "gwp_t": 7.69
+  },
+  {
+   "scenario": "S4_EU_mix",
+   "scrap_share": 0.3,
+   "method": "waste",
+   "gwp_t": 5.47
+  },
+  {
+   "scenario": "S4_EU_mix",
+   "scrap_share": 0.3,
+   "method": "coproduct_50",
+   "gwp_t": 6.62
+  },
+  {
+   "scenario": "S4_EU_mix",
+   "scrap_share": 0.3,
+   "method": "coproduct_100",
+   "gwp_t": 7.76
+  },
+  {
+   "scenario": "S5_Gulf_gas_captive",
+   "scrap_share": 0.01,
+   "method": "waste",
+   "gwp_t": 10.95
+  },
+  {
+   "scenario": "S5_Gulf_gas_captive",
+   "scrap_share": 0.01,
+   "method": "coproduct_50",
+   "gwp_t": 11.0
+  },
+  {
+   "scenario": "S5_Gulf_gas_captive",
+   "scrap_share": 0.01,
+   "method": "coproduct_100",
+   "gwp_t": 11.06
+  },
+  {
+   "scenario": "S5_Gulf_gas_captive",
+   "scrap_share": 0.15,
+   "method": "waste",
+   "gwp_t": 9.46
+  },
+  {
+   "scenario": "S5_Gulf_gas_captive",
+   "scrap_share": 0.15,
+   "method": "coproduct_50",
+   "gwp_t": 10.29
+  },
+  {
+   "scenario": "S5_Gulf_gas_captive",
+   "scrap_share": 0.15,
+   "method": "coproduct_100",
+   "gwp_t": 11.12
+  },
+  {
+   "scenario": "S5_Gulf_gas_captive",
+   "scrap_share": 0.3,
+   "method": "waste",
+   "gwp_t": 7.87
+  },
+  {
+   "scenario": "S5_Gulf_gas_captive",
+   "scrap_share": 0.3,
+   "method": "coproduct_50",
+   "gwp_t": 9.53
+  },
+  {
+   "scenario": "S5_Gulf_gas_captive",
+   "scrap_share": 0.3,
+   "method": "coproduct_100",
+   "gwp_t": 11.19
+  },
+  {
+   "scenario": "S6_Shandong_coal_captive",
+   "scrap_share": 0.01,
+   "method": "waste",
+   "gwp_t": 17.35
+  },
+  {
+   "scenario": "S6_Shandong_coal_captive",
+   "scrap_share": 0.01,
+   "method": "coproduct_50",
+   "gwp_t": 17.44
+  },
+  {
+   "scenario": "S6_Shandong_coal_captive",
+   "scrap_share": 0.01,
+   "method": "coproduct_100",
+   "gwp_t": 17.52
+  },
+  {
+   "scenario": "S6_Shandong_coal_captive",
+   "scrap_share": 0.15,
+   "method": "waste",
+   "gwp_t": 14.96
+  },
+  {
+   "scenario": "S6_Shandong_coal_captive",
+   "scrap_share": 0.15,
+   "method": "coproduct_50",
+   "gwp_t": 16.27
+  },
+  {
+   "scenario": "S6_Shandong_coal_captive",
+   "scrap_share": 0.15,
+   "method": "coproduct_100",
+   "gwp_t": 17.59
+  },
+  {
+   "scenario": "S6_Shandong_coal_captive",
+   "scrap_share": 0.3,
+   "method": "waste",
+   "gwp_t": 12.4
+  },
+  {
+   "scenario": "S6_Shandong_coal_captive",
+   "scrap_share": 0.3,
+   "method": "coproduct_50",
+   "gwp_t": 15.03
+  },
+  {
+   "scenario": "S6_Shandong_coal_captive",
+   "scrap_share": 0.3,
+   "method": "coproduct_100",
+   "gwp_t": 17.66
+  }
+ ],
+ "financial": {
+  "S1_Quebec_hydro": {
+   "cbam_direct_t": 1.476,
+   "net_exposure_t": 0.053,
+   "cbam_cost_eur_t": 4.2,
+   "footprint_band_t": 1.68,
+   "band_value_eur_t_if_priced": 134.4
+  },
+  "S2_Norway_hydro": {
+   "cbam_direct_t": 1.476,
+   "net_exposure_t": 0.053,
+   "cbam_cost_eur_t": 4.2,
+   "footprint_band_t": 1.69,
+   "band_value_eur_t_if_priced": 135.2
+  },
+  "S3_Iceland_hydro_geo": {
+   "cbam_direct_t": 1.476,
+   "net_exposure_t": 0.053,
+   "cbam_cost_eur_t": 4.2,
+   "footprint_band_t": 1.66,
+   "band_value_eur_t_if_priced": 132.8
+  },
+  "S4_EU_mix": {
+   "cbam_direct_t": 1.476,
+   "net_exposure_t": 0.053,
+   "cbam_cost_eur_t": 4.2,
+   "footprint_band_t": 1.84,
+   "band_value_eur_t_if_priced": 147.2
+  },
+  "S5_Gulf_gas_captive": {
+   "cbam_direct_t": 1.476,
+   "net_exposure_t": 0.053,
+   "cbam_cost_eur_t": 4.2,
+   "footprint_band_t": 2.44,
+   "band_value_eur_t_if_priced": 195.2
+  },
+  "S6_Shandong_coal_captive": {
+   "cbam_direct_t": 1.476,
+   "net_exposure_t": 0.053,
+   "cbam_cost_eur_t": 4.2,
+   "footprint_band_t": 5.47,
+   "band_value_eur_t_if_priced": 437.6
+  }
+ },
+ "register_rows_used": [
+  "R01",
+  "R02",
+  "R03",
+  "R04",
+  "R05",
+  "R06",
+  "R07",
+  "R08",
+  "R09",
+  "R10",
+  "R11",
+  "R12",
+  "R13",
+  "R14",
+  "R15",
+  "R16",
+  "R17",
+  "R18",
+  "R19",
+  "R20",
+  "R21",
+  "R22",
+  "R23",
+  "R24",
+  "R25",
+  "R26",
+  "R27",
+  "R28",
+  "R29",
+  "R30",
+  "R31",
+  "R32",
+  "R33",
+  "R34",
+  "R35",
+  "R36"
+ ]
+}
